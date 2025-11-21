@@ -1,6 +1,6 @@
 """Regression tests."""
-
-from tabulate import tabulate, TableFormat, Line, DataRow
+from templates import TableFormat, Line, DataRow
+from tabulate import tabulate
 from common import assert_equal, skip
 
 
