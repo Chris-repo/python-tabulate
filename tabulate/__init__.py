@@ -1,17 +1,12 @@
 """Pretty-print tabular data."""
 
-import warnings
 from templates import _table_formats, TableFormat, Line, DataRow, _html_begin_table_without_header
 from tabulate_functions import *
-from tabulate_core import tabulate
+from tabulate_core import tabulate, simple_separated_format, _DEFAULT_FLOATFMT, _DEFAULT_INTFMT
 
-from itertools import chain, zip_longest as izip_longest
-from functools import reduce, partial
-import io
+
 import re
-import math
 import textwrap
-import dataclasses
 import sys
 
 

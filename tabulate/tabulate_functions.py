@@ -913,6 +913,7 @@ def _format_table(
 
 __all__ = [
     "wcwidth",
+    "simple_separated_format",
     "_is_multiline",
     "_expand_iterable",
     "_expand_numparse",
@@ -922,5 +923,6 @@ __all__ = [
     "_format",
     "_align_column",
     "_align_header",
-    "_format_table"
+    "_format_table",
+    "_is_file"
 ]
