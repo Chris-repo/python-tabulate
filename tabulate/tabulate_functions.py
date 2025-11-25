@@ -1,7 +1,7 @@
 from templates import TableFormat, DataRow, Line, _html_begin_table_without_header
 from custom_text_wrap import _CustomTextWrap
 
-from functools import reduce
+from functools import reduce, partial
 from collections.abc import Iterable
 
 import io
