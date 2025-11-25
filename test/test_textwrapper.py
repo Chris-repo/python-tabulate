@@ -2,7 +2,8 @@
 
 import datetime
 
-from tabulate import _CustomTextWrap as CTW, tabulate, _strip_ansi
+from tabulate import tabulate, _strip_ansi
+from tabulate_functions import _CustomTextWrap as CTW
 from textwrap import TextWrapper as OTW
 
 from common import skip, assert_equal

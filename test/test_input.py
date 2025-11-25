@@ -1,6 +1,7 @@
 """Test support of the various forms of tabular data."""
 
-from tabulate import tabulate, SEPARATING_LINE
+from tabulate import tabulate
+from tabulate_core import SEPARATING_LINE
 from common import assert_equal, assert_in, raises, skip
 
 try:

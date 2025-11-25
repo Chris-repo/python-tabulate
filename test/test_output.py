@@ -3,7 +3,8 @@
 from pytest import mark
 
 from common import assert_equal, raises, skip, check_warnings
-from tabulate import tabulate, simple_separated_format, SEPARATING_LINE
+from tabulate_core import SEPARATING_LINE
+from tabulate import tabulate, simple_separated_format
 
 # _test_table shows
 #  - coercion of a string to a number,
