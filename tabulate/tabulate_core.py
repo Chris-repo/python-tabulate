@@ -1,4 +1,5 @@
 import dataclasses
+import warnings
 from tabulate_functions import *
 from tabulate_functions import _ansi_codes
 

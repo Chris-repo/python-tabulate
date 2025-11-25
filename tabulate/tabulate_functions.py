@@ -2,14 +2,11 @@ from templates import TableFormat, DataRow, Line, _html_begin_table_without_head
 from custom_text_wrap import _CustomTextWrap
 
 from functools import reduce
-from collections.abc import Iterable, Sized
-from itertools import chain, zip_longest as izip_longest
+from collections.abc import Iterable
 
-import warnings
 import io
 import re
 import math
-import dataclasses
 
 try:
     import wcwidth  # optional wide-character (CJK) support
